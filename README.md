@@ -8,9 +8,10 @@ terms don't allow that, and the number can be banned without warning. Arthur cho
 knowingly: [ADR-022](docs/planning/phase-5-architecture-decisions.md#adr-022-waha-replaces-metas-cloud-api)
 records the decision and its risks. The records live in Postgres and survive a ban.
 
-**Status: slice 4 of 8.** The parser, the ledger, the WhatsApp channel and its privacy
-controls exist, and the channel is proved with signed fixtures only. No number has been linked yet, there's
-no server, and no model is used.
+**Status: frozen (2026-12-04).** Arthur's larger finance agent, Ava, replaces it.
+[docs/status.md](docs/status.md) lists what works, what won't be built, and each branch.
+The parser, the ledger, the WhatsApp channel and its privacy controls exist, proved with
+invented data only. No number was ever linked, and nothing was deployed.
 
 **Security comes first:** no real person's data enters the system before
 [this gate](docs/planning/slice-plan.md#the-real-data-gate) passes. See
